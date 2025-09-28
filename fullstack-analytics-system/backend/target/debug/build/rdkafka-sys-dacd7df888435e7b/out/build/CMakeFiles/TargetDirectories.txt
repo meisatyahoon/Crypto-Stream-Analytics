@@ -1,0 +1,7 @@
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/CMakeFiles/INSTALL.dir
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/CMakeFiles/ALL_BUILD.dir
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/CMakeFiles/ZERO_CHECK.dir
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/src/CMakeFiles/rdkafka.dir
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/src/CMakeFiles/INSTALL.dir
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/src-cpp/CMakeFiles/rdkafka++.dir
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/src-cpp/CMakeFiles/INSTALL.dir

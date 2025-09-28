@@ -1,0 +1,10 @@
+^C:\DEV\FULLSTACK-ANALYTICS-SYSTEM\BACKEND\TARGET\DEBUG\BUILD\RDKAFKA-SYS-DACD7DF888435E7B\OUT\BUILD\CMAKEFILES\419B4BB7F5BD021DF0D0F662FE582515\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

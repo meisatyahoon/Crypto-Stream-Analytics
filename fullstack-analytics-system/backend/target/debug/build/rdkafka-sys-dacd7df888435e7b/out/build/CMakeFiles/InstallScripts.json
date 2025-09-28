@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/cmake_install.cmake",
+		"C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/src/cmake_install.cmake",
+		"C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/build/src-cpp/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

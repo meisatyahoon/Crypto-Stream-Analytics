@@ -1,0 +1,13 @@
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/cmake/RdKafka/RdKafkaConfig.cmake
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/cmake/RdKafka/RdKafkaConfigVersion.cmake
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/cmake/RdKafka/FindLZ4.cmake
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/cmake/RdKafka/RdKafkaTargets.cmake
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/cmake/RdKafka/RdKafkaTargets-debug.cmake
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/share/licenses/librdkafka/LICENSES.txt
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/pkgconfig/rdkafka-static.pc
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/rdkafka.lib
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/include/librdkafka/rdkafka.h
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/include/librdkafka/rdkafka_mock.h
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/pkgconfig/rdkafka++-static.pc
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/lib/rdkafka++.lib
+C:/dev/fullstack-analytics-system/backend/target/debug/build/rdkafka-sys-dacd7df888435e7b/out/include/librdkafka/rdkafkacpp.h

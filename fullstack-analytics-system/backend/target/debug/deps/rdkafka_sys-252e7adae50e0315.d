@@ -1,0 +1,10 @@
+C:\dev\fullstack-analytics-system\backend\target\debug\deps\rdkafka_sys-252e7adae50e0315.d: C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\lib.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\bindings.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\helpers.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\types.rs
+
+C:\dev\fullstack-analytics-system\backend\target\debug\deps\librdkafka_sys-252e7adae50e0315.rlib: C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\lib.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\bindings.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\helpers.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\types.rs
+
+C:\dev\fullstack-analytics-system\backend\target\debug\deps\librdkafka_sys-252e7adae50e0315.rmeta: C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\lib.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\bindings.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\helpers.rs C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\types.rs
+
+C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\lib.rs:
+C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\bindings.rs:
+C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\helpers.rs:
+C:\Users\rs707\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rdkafka-sys-4.9.0+2.10.0\src\types.rs:
